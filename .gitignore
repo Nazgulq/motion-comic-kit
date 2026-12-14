@@ -1,0 +1,22 @@
+node_modules/
+
+# rendered video
+out/*
+!out/.gitkeep
+
+# generated before every render
+src/available-media.js
+
+# synthesised by `npm run sound`
+media/audio/*.wav
+!media/audio/.gitkeep
+
+# originals kept by `npm run narration`
+media/audio/raw/
+
+# your own images
+media/episode01/*
+!media/episode01/.gitkeep
+
+.DS_Store
+Thumbs.db
